@@ -185,7 +185,7 @@ fun_fact    : "200+ LeetCode problems solved in Java 🚀"
 ### 📖 Daily Learning Quote
 
 <!-- daily-learning-quote -->
-> “Distributed systems reward explicit contracts and honest failure handling.”
+> “Automation is most useful when it makes a real, repeatable task safer.”
 <!-- /daily-learning-quote -->
 
 ---
