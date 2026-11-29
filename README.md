@@ -185,7 +185,7 @@ fun_fact    : "200+ LeetCode problems solved in Java 🚀"
 ### 📖 Daily Learning Quote
 
 <!-- daily-learning-quote -->
-> “Automation is most useful when it makes a real, repeatable task safer.”
+> “Don't just fix the symptom; verify the cause.”
 <!-- /daily-learning-quote -->
 
 ---
