@@ -185,7 +185,7 @@ fun_fact    : "200+ LeetCode problems solved in Java 🚀"
 ### 📖 Daily Learning Quote
 
 <!-- daily-learning-quote -->
-> “Don't just fix the symptom; verify the cause.”
+> “Every refactor should make the code easier to reason about.”
 <!-- /daily-learning-quote -->
 
 ---
